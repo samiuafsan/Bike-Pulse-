@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.radxis.bikegps"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "com.radxis.bikegps"
         minSdk = 26
@@ -13,9 +14,23 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    kotlinOptions { jvmTarget = "17" }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    buildTypes {
+        debug {
+            // Android default debug signing
+        }
+
+        release {
+            isMinifyEnabled = false
+        }
+    }
 }
