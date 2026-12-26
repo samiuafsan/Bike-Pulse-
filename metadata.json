@@ -1,0 +1,6 @@
+{
+  "name": "Bike GPS & Mileage",
+  "description": "Offline-first motorcycle GPS speedometer, OpenStreetMap live trip tracker, foreground tracking service, fuel mileage calculator (km/L), statistics, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

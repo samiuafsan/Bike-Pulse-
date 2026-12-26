@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bike GPS &amp; Mileage</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_fuel">Fuel</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+    <string name="notification_channel_tracking">Active Ride Tracking</string>
+    <string name="notification_channel_tracking_desc">Shows live speed, distance, and duration while recording a bike ride.</string>
+    <string name="notification_stop_action">Stop Ride</string>
+    <string name="permission_location_title">Enable GPS Tracking</string>
+    <string name="permission_location_body">Bike GPS &amp; Mileage needs precise location access to measure live speed, route distance, and draw your ride on OpenStreetMap. All trip data stays offline on your phone.</string>
+    <string name="permission_grant">Allow Location</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="osm_attribution">© OpenStreetMap contributors</string>
+</resources>
